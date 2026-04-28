@@ -103,6 +103,7 @@ with st.sidebar:
     st.divider()
 
     page = st.radio("Chọn trang", [
+        "Giới thiệu",
         "Tổng quan",
         "Phân tích theo thời gian",
         "Sân bay & Hãng bay",
@@ -115,7 +116,38 @@ with st.sidebar:
     st.markdown(f"- {ov['total_flights']/1e6:.1f}M chuyến bay")
     st.markdown(f"- {int(ov['n_carriers'])} hãng · {int(ov['n_airports'])} sân bay")
     st.markdown(f"- Năm 2003–2023")
+# ══════════════════════════════════════════════════════════════
+# TRANG: GIỚI THIỆU
+# ══════════════════════════════════════════════════════════════
+if page == "Giới thiệu":
+    st.title("Giới thiệu dự án")
 
+    st.subheader("📊 Dataset")
+    st.markdown("""
+Dataset được lấy từ US Bureau of Transportation Statistics (BTS),
+bao gồm dữ liệu chuyến bay nội địa Mỹ giai đoạn 2003–2023.
+
+Dữ liệu chứa các thông tin:
+- Hãng bay (carrier)
+- Sân bay đi / đến (origin, destination)
+- Thời gian (tháng, mùa)
+- Thông tin delay và nguyên nhân delay
+
+Dataset có quy mô lớn (hàng triệu bản ghi), phù hợp xử lý bằng Apache Spark.
+    """)
+
+    st.subheader("🎯 Mục tiêu bài toán")
+    st.markdown("""
+Mục tiêu của dự án là phân tích và dự đoán tình trạng delay trong hệ thống hàng không Mỹ.
+
+Cụ thể:
+- Xác định sân bay và hãng bay có tỷ lệ delay cao
+- Phân tích xu hướng delay theo thời gian
+- Xây dựng mô hình học máy để dự đoán nguy cơ delay ở cấp độ hệ thống (airport-level risk)
+
+Kết quả giúp hỗ trợ cơ quan quản lý đưa ra quyết định giảm thiểu delay.
+
+    """)
 # ══════════════════════════════════════════════════════════════
 # TRANG 1: TỔNG QUAN
 # ══════════════════════════════════════════════════════════════
