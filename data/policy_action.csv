@@ -1,0 +1,433 @@
+airport,airport_name,n_records,avg_prob_high_delay_pct,pred_high_pct,total_flights
+DUT,"Unalaska, AK: Unalaska Airport",5,86.55,100.0,383.0
+SOP,"Pinehurst/Southern Pines, NC: Moore County",5,81.67,80.0,76.0
+MCN,"Macon, GA: Middle Georgia Regional",29,78.95,79.3,2628.0
+PQI,"Presque Isle/Houlton, ME: Presque Isle International",32,78.63,84.4,1597.0
+ISO,"Kinston, NC: Kinston Regional Jetport at Stallings Field",8,76.07,87.5,498.0
+APF,"Naples, FL: Naples Municipal",11,74.96,72.7,726.0
+PGD,"Punta Gorda, FL: Punta Gorda Airport",38,70.68,81.6,17514.0
+LGA,"New York, NY: LaGuardia",1319,67.52,76.3,1002603.0
+EWR,"Newark, NJ: Newark Liberty International",1343,67.41,74.8,1218153.0
+SCK,"Stockton, CA: Stockton Metro",22,66.88,68.2,1080.0
+BQN,"Aguadilla, PR: Rafael Hernandez",253,66.41,66.8,13495.0
+CIC,"Chico, CA: Chico Municipal",60,64.56,71.7,6221.0
+OTH,"North Bend/Coos Bay, OR: Southwest Oregon Regional",83,63.42,65.1,4172.0
+SFB,"Sanford, FL: Orlando Sanford International",37,63.0,70.3,30202.0
+PSE,"Ponce, PR: Mercedita",128,62.9,65.6,6552.0
+TTN,"Trenton, NJ: Trenton Mercer",71,62.44,62.0,11820.0
+ILG,"Wilmington, DE: New Castle",22,59.55,59.1,860.0
+AZA,"Phoenix, AZ: Phoenix - Mesa Gateway",29,59.39,58.6,12299.0
+SLE,"Salem, OR: McNary Field",9,59.22,55.6,482.0
+SFO,"San Francisco, CA: San Francisco International",1247,59.2,64.8,1293774.0
+ORD,"Chicago, IL: Chicago O'Hare International",1447,58.15,63.7,2849845.0
+CMI,"Champaign/Urbana, IL: University of Illinois/Willard",133,57.88,60.2,19080.0
+ASE,"Aspen, CO: Aspen Pitkin County Sardy Field",117,57.16,58.1,37142.0
+UIN,"Quincy, IL: Quincy Regional-Baldwin Field",5,56.69,40.0,331.0
+PHL,"Philadelphia, PA: Philadelphia International",1384,56.52,59.1,777981.0
+CDB,"Cold Bay, AK: Cold Bay Airport",12,56.52,50.0,190.0
+UST,"St. Augustine, FL: Northeast Florida Regional",9,56.21,55.6,156.0
+HYA,"Hyannis, MA: Cape Cod Gateway",9,56.19,55.6,246.0
+USA,"Concord, NC: Concord Padgett Regional",34,56.08,55.9,2888.0
+CEC,"Crescent City, CA: Jack McNamara Field",54,56.02,63.0,4565.0
+BFM,"Mobile, AL: Mobile Downtown",6,55.85,66.7,76.0
+PMD,"Palmdale, CA: Palmdale USAF Plant 42",5,55.19,80.0,366.0
+ANC,"Anchorage, AK: Ted Stevens Anchorage International",545,55.11,57.2,154380.0
+PBI,"West Palm Beach/Palm Beach, FL: Palm Beach International",943,54.45,56.2,219126.0
+JFK,"New York, NY: John F. Kennedy International",930,54.43,56.5,924239.0
+DBQ,"Dubuque, IA: Dubuque Regional",74,54.31,52.7,6026.0
+HPN,"White Plains, NY: Westchester County",480,53.96,55.8,75889.0
+ATL,"Atlanta, GA: Hartsfield-Jackson Atlanta International",1357,53.33,54.2,3441040.0
+PFN,"Panama City, FL: Bay County",78,52.86,55.1,9072.0
+EGE,"Eagle, CO: Eagle County Regional",289,52.78,54.0,18155.0
+LAS,"Las Vegas, NV: Harry Reid International",206,52.71,53.4,245997.0
+ISP,"Islip, NY: Long Island MacArthur",202,52.67,54.0,59266.0
+BTV,"Burlington, VT: Burlington International",759,52.65,54.0,60490.0
+MQT,"Marquette, MI: Sawyer International",134,52.45,53.0,7252.0
+SHD,"Staunton, VA: Shenandoah Valley Regional",24,52.42,54.2,1395.0
+CLT,"Charlotte, NC: Charlotte Douglas International",1246,52.4,51.9,1305521.0
+SJU,"San Juan, PR: Luis Munoz Marin International",756,52.37,54.4,241425.0
+PIA,"Peoria, IL: General Downing - Peoria International",449,52.17,52.6,38628.0
+FLL,"Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",1090,51.83,52.5,688138.0
+MEI,"Meridian, MS: Key Field",120,51.38,51.7,8763.0
+DFW,"Dallas/Fort Worth, TX: Dallas/Fort Worth International",1324,51.37,53.7,2319526.0
+BOS,"Boston, MA: Logan International",1401,51.28,54.5,1056814.0
+SWF,"Newburgh/Poughkeepsie, NY: New York Stewart International",231,51.24,51.1,16159.0
+RDD,"Redding, CA: Redding Municipal",106,50.91,52.8,11210.0
+MLI,"Moline, IL: Quad City International",426,50.91,49.8,41925.0
+HGR,"Hagerstown, MD: Hagerstown Regional-Richard A. Henson Field",35,50.71,51.4,638.0
+IAH,"Houston, TX: George Bush Intercontinental/Houston",1236,50.67,49.9,1534877.0
+ROC,"Rochester, NY: Greater Rochester International",911,50.64,51.2,95170.0
+CMX,"Hancock/Houghton, MI: Houghton County Memorial",80,50.6,52.5,4482.0
+MHT,"Manchester, NH: Manchester-Boston Regional",556,50.34,50.7,88527.0
+IFP,"Bullhead City, AZ: Laughlin/Bullhead International",5,50.34,40.0,153.0
+SYR,"Syracuse, NY: Syracuse Hancock International",1027,50.2,50.8,95879.0
+BLV,"Belleville, IL: Scott AFB/MidAmerica",16,49.72,50.0,1722.0
+PVD,"Providence, RI: Theodore Francis Green State",793,49.65,49.4,141718.0
+ITH,"Ithaca/Cortland, NY: Ithaca Tompkins International",49,49.51,55.1,3010.0
+JAX,"Jacksonville, FL: Jacksonville International",1226,49.49,50.0,238173.0
+GRR,"Grand Rapids, MI: Gerald R. Ford International",1011,49.45,50.0,125717.0
+GSP,"Greer, SC: Greenville-Spartanburg International",840,49.42,50.4,96311.0
+MIA,"Miami, FL: Miami International",922,49.25,50.0,678964.0
+DTW,"Detroit, MI: Detroit Metro Wayne County",1465,49.25,48.5,1331416.0
+PWM,"Portland, ME: Portland International Jetport",861,49.21,49.0,75782.0
+SUX,"Sioux City, IA: Sioux Gateway Brig Gen Bud Day Field",56,49.17,48.2,3125.0
+ACV,"Arcata/Eureka, CA: California Redwood Coast Humboldt County",105,48.99,51.4,23298.0
+PVU,"Provo, UT: Provo Municipal",50,48.93,50.0,4051.0
+SEA,"Seattle, WA: Seattle/Tacoma International",1222,48.89,46.7,1136983.0
+MDW,"Chicago, IL: Chicago Midway International",637,48.87,49.6,828591.0
+ORF,"Norfolk, VA: Norfolk International",1196,48.49,49.7,155412.0
+HOU,"Houston, TX: William P Hobby",625,48.45,45.9,519412.0
+MSP,"Minneapolis, MN: Minneapolis-St Paul International",1376,48.44,48.8,1105346.0
+BUF,"Buffalo, NY: Buffalo Niagara International",1225,48.38,49.7,185451.0
+DCA,"Washington, DC: Ronald Reagan Washington National",1361,48.3,50.4,783573.0
+DIK,"Dickinson, ND: Dickinson - Theodore Roosevelt Regional",62,48.21,46.8,3367.0
+CLE,"Cleveland, OH: Cleveland-Hopkins International",1324,48.17,49.0,468080.0
+TPA,"Tampa, FL: Tampa International",1109,48.17,48.9,632236.0
+CAK,"Akron, OH: Akron-Canton Regional",540,48.11,47.8,56745.0
+DSM,"Des Moines, IA: Des Moines International",1033,47.98,48.2,116284.0
+PPG,"Pago Pago, TT: Pago Pago International",45,47.94,57.8,423.0
+RIC,"Richmond, VA: Richmond International",1209,47.92,48.3,163020.0
+BDL,"Hartford, CT: Bradley International",1146,47.87,48.3,216368.0
+PVD,"Providence, RI: Rhode Island Tf Green International",253,47.69,46.2,23242.0
+ICT,"Wichita, KS: Wichita Dwight D Eisenhower National",906,47.65,48.5,88697.0
+RDU,"Raleigh/Durham, NC: Raleigh-Durham International",1384,47.64,48.2,447461.0
+DEN,"Denver, CO: Denver International",1376,47.54,44.8,2147364.0
+AVP,"Scranton/Wilkes-Barre, PA: Wilkes Barre Scranton International",441,47.5,47.4,25295.0
+COS,"Colorado Springs, CO: City of Colorado Springs Municipal",635,47.47,47.1,105442.0
+MKE,"Milwaukee, WI: General Mitchell International",1170,47.44,47.8,279288.0
+GUC,"Gunnison, CO: Gunnison-Crested Butte Regional",216,47.37,46.3,7313.0
+SAV,"Savannah, GA: Savannah/Hilton Head International",970,47.36,47.6,115123.0
+DHN,"Dothan, AL: Dothan Regional",128,47.35,50.8,13510.0
+BHM,"Birmingham, AL: Birmingham-Shuttlesworth International",957,47.3,48.0,162676.0
+CAE,"Columbia, SC: Columbia Metropolitan",612,47.25,47.7,77987.0
+MEM,"Memphis, TN: Memphis International",1174,47.02,46.4,353365.0
+OKC,"Oklahoma City, OK: Will Rogers World",1146,46.97,47.6,186620.0
+FSD,"Sioux Falls, SD: Joe Foss Field",702,46.96,46.0,55865.0
+OWB,"Owensboro, KY: Owensboro Daviess County Regional",21,46.9,42.9,186.0
+LNK,"Lincoln, NE: Lincoln Airport",276,46.89,48.2,24847.0
+DAY,"Dayton, OH: James M Cox/Dayton International",948,46.85,47.2,108283.0
+TOL,"Toledo, OH: Eugene F Kranz Toledo Express",34,46.85,47.1,1295.0
+SDF,"Louisville, KY: Louisville Muhammad Ali International",1105,46.82,46.6,172335.0
+BGR,"Bangor, ME: Bangor International",378,46.73,47.9,26170.0
+MHK,"Manhattan/Ft. Riley, KS: Manhattan Regional",100,46.72,51.0,8597.0
+FWA,"Fort Wayne, IN: Fort Wayne International",425,46.7,46.8,48707.0
+MOD,"Modesto, CA: Modesto City-County-Harry Sham Field",52,46.67,51.9,7323.0
+LIT,"Little Rock, AR: Bill and Hillary Clinton Nat Adams Field",919,46.67,46.6,131983.0
+ALB,"Albany, NY: Albany International",1018,46.56,45.9,108885.0
+LYH,"Lynchburg, VA: Lynchburg Regional/Preston Glenn Field",89,46.5,46.1,8020.0
+GSO,"Greensboro/High Point, NC: Piedmont Triad International",862,46.45,47.0,104730.0
+EAU,"Eau Claire, WI: Chippewa Valley Regional",69,46.42,46.4,4003.0
+PSG,"Petersburg, AK: Petersburg James A Johnson",116,46.36,45.7,6955.0
+STL,"St. Louis, MO: St Louis Lambert International",1411,46.31,45.4,567606.0
+TVC,"Traverse City, MI: Cherry Capital",557,46.3,46.1,35255.0
+MHT,"Manchester, NH: Manchester Boston Regional",133,46.22,48.1,14209.0
+CMH,"Columbus, OH: John Glenn Columbus International",1277,46.2,47.1,285601.0
+BNA,"Nashville, TN: Nashville International",1391,46.14,45.3,565777.0
+TUL,"Tulsa, OK: Tulsa International",1037,46.04,46.5,164483.0
+MTJ,"Montrose/Delta, CO: Montrose Regional",427,46.01,46.4,18799.0
+MAF,"Midland/Odessa, TX: Midland International Air and Space Port",435,46.0,46.4,68923.0
+TYS,"Knoxville, TN: McGhee Tyson",842,45.85,45.6,112960.0
+SAT,"San Antonio, TX: San Antonio International",1210,45.83,45.1,311310.0
+AKN,"King Salmon, AK: King Salmon Airport",59,45.73,45.8,1449.0
+SRQ,"Sarasota/Bradenton, FL: Sarasota/Bradenton International",703,45.69,46.1,67099.0
+PNS,"Pensacola, FL: Pensacola International",820,45.67,46.7,90464.0
+IND,"Indianapolis, IN: Indianapolis International",1449,45.52,45.7,314520.0
+CWA,"Mosinee, WI: Central Wisconsin",257,45.48,46.7,17092.0
+PHX,"Phoenix, AZ: Phoenix Sky Harbor International",1313,45.46,42.2,1530585.0
+CKB,"Clarksburg/Fairmont, WV: North Central West Virginia",51,45.42,41.2,1861.0
+ATW,"Appleton, WI: Appleton International",465,45.4,44.1,43117.0
+AVL,"Asheville, NC: Asheville Regional",548,45.38,44.9,52830.0
+VLD,"Valdosta, GA: Valdosta Regional",111,45.37,43.2,9679.0
+MCO,"Orlando, FL: Orlando International",1138,45.29,42.2,1110159.0
+ACK,"Nantucket, MA: Nantucket Memorial",80,45.26,43.8,6518.0
+BLV,"Belleville, IL: Scott AFB MidAmerica St Louis",9,45.24,55.6,708.0
+SPI,"Springfield, IL: Abraham Lincoln Capital",196,45.07,47.4,10478.0
+BWI,"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",1253,45.05,43.5,795117.0
+AUS,"Austin, TX: Austin - Bergstrom International",1345,44.98,43.5,465054.0
+RSW,"Fort Myers, FL: Southwest Florida International",990,44.96,45.7,239508.0
+FNT,"Flint, MI: Bishop International",495,44.96,44.6,45740.0
+MSN,"Madison, WI: Dane County Regional-Truax Field",810,44.94,44.8,93847.0
+MBS,"Saginaw/Bay City/Midland, MI: MBS International",228,44.84,44.3,21186.0
+IAD,"Washington, DC: Washington Dulles International",1306,44.8,43.8,698360.0
+CRW,"Charleston/Dunbar, WV: Yeager",354,44.7,45.5,27336.0
+COU,"Columbia, MO: Columbia Regional",123,44.62,43.9,7817.0
+BMI,"Bloomington/Normal, IL: Central Il Regional Airport at Bloomington",404,44.51,44.1,25324.0
+XNA,"Fayetteville, AR: Northwest Arkansas Regional",584,44.45,44.2,84309.0
+CHS,"Charleston, SC: Charleston AFB/International",1121,44.43,44.6,141353.0
+CVG,"Cincinnati, OH: Cincinnati/Northern Kentucky International",1060,44.38,42.8,598960.0
+LAN,"Lansing, MI: Capital Region International",353,44.35,44.8,26903.0
+LBB,"Lubbock, TX: Lubbock Preston Smith International",439,44.28,44.6,60215.0
+RAP,"Rapid City, SD: Rapid City Regional",463,44.22,44.7,42584.0
+MCI,"Kansas City, MO: Kansas City International",1461,44.18,44.3,449781.0
+DAB,"Daytona Beach, FL: Daytona Beach International",316,44.1,43.7,22494.0
+MSY,"New Orleans, LA: Louis Armstrong New Orleans International",1406,44.08,42.9,390362.0
+VPS,"Valparaiso, FL: Eglin AFB Destin Fort Walton Beach",557,44.07,44.0,64974.0
+MLB,"Melbourne, FL: Melbourne International",191,43.99,44.5,14308.0
+CHO,"Charlottesville, VA: Charlottesville Albemarle",390,43.96,44.4,30773.0
+LEX,"Lexington, KY: Blue Grass",711,43.95,43.7,77261.0
+MFE,"Mission/McAllen/Edinburg, TX: McAllen Miller International",413,43.71,43.8,32285.0
+GRB,"Green Bay, WI: Green Bay Austin Straubel International",507,43.7,42.8,44389.0
+SGF,"Springfield, MO: Springfield-Branson National",521,43.67,42.6,71676.0
+LAX,"Los Angeles, CA: Los Angeles International",1313,43.61,39.5,1774293.0
+PIT,"Pittsburgh, PA: Pittsburgh International",1443,43.53,42.9,331279.0
+DRO,"Durango, CO: Durango La Plata County",270,43.53,44.1,23459.0
+OMA,"Omaha, NE: Eppley Airfield",1272,43.5,42.7,196849.0
+LAS,"Las Vegas, NV: McCarran International",1162,43.48,41.0,1080922.0
+JAN,"Jackson/Vicksburg, MS: Jackson Medgar Wiley Evers International",617,43.47,44.7,86362.0
+LBE,"Latrobe, PA: Arnold Palmer Regional",46,43.45,43.5,3784.0
+MOB,"Mobile, AL: Mobile Regional",487,43.35,44.8,49382.0
+AMA,"Amarillo, TX: Rick Husband Amarillo International",423,43.34,43.5,55608.0
+HDN,"Hayden, CO: Yampa Valley",310,43.28,45.5,12972.0
+CID,"Cedar Rapids/Iowa City, IA: The Eastern Iowa",669,43.25,44.1,66696.0
+MLI,"Moline, IL: Quad Cities International",100,43.24,42.0,5986.0
+BTR,"Baton Rouge, LA: Baton Rouge Metropolitan/Ryan Field",526,43.18,42.8,70405.0
+ALO,"Waterloo, IA: Waterloo Regional",80,43.14,41.3,3703.0
+TOL,"Toledo, OH: Toledo Express",141,43.11,41.8,11749.0
+ELP,"El Paso, TX: El Paso International",861,43.09,41.6,164043.0
+ROC,"Rochester, NY: Frederick Douglass Grtr Rochester International",263,43.06,41.8,23722.0
+AZO,"Kalamazoo, MI: Kalamazoo/Battle Creek International",297,42.97,42.8,22707.0
+SLC,"Salt Lake City, UT: Salt Lake City International",1180,42.85,39.7,1185610.0
+EVV,"Evansville, IN: Evansville Regional",410,42.85,42.0,35545.0
+DEC,"Decatur, IL: Decatur Airport",23,42.79,43.5,1465.0
+CRP,"Corpus Christi, TX: Corpus Christi International",439,42.76,41.7,54437.0
+SBN,"South Bend, IN: South Bend International",450,42.76,42.4,49731.0
+STT,"Charlotte Amalie, VI: Cyril E King",489,42.66,43.4,31708.0
+SMF,"Sacramento, CA: Sacramento International",1145,42.48,39.9,413896.0
+HSV,"Huntsville, AL: Huntsville International-Carl T Jones Field",710,42.41,41.5,74190.0
+PIE,"St. Petersburg, FL: St Pete Clearwater International",51,42.35,43.1,26834.0
+GST,"Gustavus, AK: Gustavus Airport",33,42.33,45.5,846.0
+LCK,"Columbus, OH: Rickenbacker International",38,42.28,34.2,3203.0
+MMH,"Mammoth Lakes, CA: Mammoth Lakes Airport",37,42.27,43.2,1821.0
+STX,"Christiansted, VI: Henry E. Rohlsen",259,42.19,42.1,7254.0
+ROA,"Roanoke, VA: Roanoke Blacksburg Regional Woodrum Field",297,42.08,42.1,25341.0
+LWB,"Lewisburg, WV: Greenbrier Valley",45,42.06,40.0,1611.0
+PHF,"Newport News/Williamsburg, VA: Newport News/Williamsburg International",274,42.06,42.0,31036.0
+PDX,"Portland, OR: Portland International",1260,41.93,39.3,555522.0
+BQK,"Brunswick, GA: Brunswick Golden Isles",97,41.91,42.3,7943.0
+CHA,"Chattanooga, TN: Lovell Field",539,41.83,40.3,55550.0
+ABE,"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",526,41.77,41.1,35904.0
+HOB,"Hobbs, NM: Lea County Regional",63,41.73,38.1,3101.0
+MDT,"Harrisburg, PA: Harrisburg International",878,41.69,40.8,63272.0
+GRK,"Killeen, TX: Robert Gray AAF",232,41.66,40.9,28604.0
+ABQ,"Albuquerque, NM: Albuquerque International Sunport",1086,41.61,39.6,240090.0
+ILE,"Killeen, TX: Skylark Field",17,41.55,29.4,2590.0
+JAC,"Jackson, WY: Jackson Hole",475,41.32,39.6,36563.0
+AGS,"Augusta, GA: Augusta Regional at Bush Field",310,41.29,39.4,31700.0
+FAI,"Fairbanks, AK: Fairbanks International",230,41.25,39.1,38794.0
+ROA,"Roanoke, VA: Roanoke Blacksburg Regional",153,41.2,38.6,9066.0
+MGM,"Montgomery, AL: Montgomery Regional",325,41.19,40.3,33800.0
+ABY,"Albany, GA: Southwest Georgia Regional",120,41.19,41.7,9587.0
+SAN,"San Diego, CA: San Diego International",1350,41.1,38.9,730405.0
+MKG,"Muskegon, MI: Muskegon County",75,41.01,34.7,4374.0
+MFE,"Mission/McAllen/Edinburg, TX: McAllen International",39,40.92,41.0,2939.0
+SIT,"Sitka, AK: Sitka Rocky Gutierrez",123,40.85,43.1,11714.0
+RNO,"Reno, NV: Reno/Tahoe International",908,40.81,39.4,174182.0
+MLU,"Monroe, LA: Monroe Regional",273,40.76,38.8,25161.0
+MQT,"Marquette, MI: Marquette Sawyer Regional",24,40.62,37.5,802.0
+WRG,"Wrangell, AK: Wrangell Airport",92,40.58,40.2,5585.0
+PSP,"Palm Springs, CA: Palm Springs International",697,40.37,39.5,103069.0
+RST,"Rochester, MN: Rochester International",283,40.24,38.9,20942.0
+ABI,"Abilene, TX: Abilene Regional",113,40.19,40.7,17085.0
+BRW,"Barrow, AK: Wiley Post/Will Rogers Memorial",90,40.17,41.1,4996.0
+BPT,"Beaumont/Port Arthur, TX: Jack Brooks Regional",112,40.16,38.4,6827.0
+HHH,"Hilton Head, SC: Hilton Head Airport",73,39.99,41.1,6981.0
+SAF,"Santa Fe, NM: Santa Fe Municipal",139,39.97,37.4,11070.0
+ONT,"Ontario, CA: Ontario International",897,39.94,38.2,222734.0
+COD,"Cody, WY: Yellowstone Regional",139,39.89,40.3,8998.0
+EUG,"Eugene, OR: Mahlon Sweet Field",312,39.82,37.5,53238.0
+GPT,"Gulfport/Biloxi, MS: Gulfport-Biloxi International",498,39.61,39.0,42969.0
+MFR,"Medford, OR: Rogue Valley International - Medford",252,39.44,37.3,50794.0
+XWA,"Williston, ND: Williston Basin International",24,39.44,41.7,2508.0
+PIB,"Hattiesburg/Laurel, MS: Hattiesburg-Laurel Regional",51,39.38,43.1,2748.0
+GEG,"Spokane, WA: Spokane International",760,39.24,37.8,121378.0
+BOI,"Boise, ID: Boise Air Terminal",795,39.16,37.7,159946.0
+BUR,"Burbank, CA: Bob Hope",703,38.98,35.4,227027.0
+FOD,"Fort Dodge, IA: Fort Dodge Regional",26,38.91,38.5,1357.0
+SCE,"State College, PA: University Park",240,38.82,38.8,14882.0
+ACY,"Atlantic City, NJ: Atlantic City International",99,38.8,38.4,16385.0
+PGV,"Greenville, NC: Pitt Greenville",41,38.67,41.5,2998.0
+XNA,"Fayetteville, AR: Northwest Arkansas National",206,38.63,35.4,17386.0
+FAR,"Fargo, ND: Hector International",495,38.61,37.0,48466.0
+FSM,"Fort Smith, AR: Fort Smith Regional",212,38.58,37.7,16750.0
+CSG,"Columbus, GA: Columbus Airport",151,38.23,37.7,13948.0
+CRW,"Charleston/Dunbar, WV: West Virginia International Yeager",77,38.22,36.4,6247.0
+TUS,"Tucson, AZ: Tucson International",941,38.21,35.9,160037.0
+GUM,"Guam, TT: Guam International",74,38.1,37.8,3279.0
+BRO,"Brownsville, TX: Brownsville South Padre Island International",224,37.96,38.4,19438.0
+RFD,"Rockford, IL: Chicago/Rockford International",50,37.93,40.0,2570.0
+FAT,"Fresno, CA: Fresno Yosemite International",510,37.9,34.7,101305.0
+GNV,"Gainesville, FL: Gainesville Regional",244,37.78,36.9,23040.0
+ORH,"Worcester, MA: Worcester Regional",83,37.74,37.3,4281.0
+LSE,"La Crosse, WI: La Crosse Regional",212,37.73,35.8,15992.0
+HNL,"Honolulu, HI: Daniel K Inouye International",735,37.69,34.7,429117.0
+TLH,"Tallahassee, FL: Tallahassee International",448,37.64,35.9,45675.0
+TUP,"Tupelo, MS: Tupelo Regional",9,37.56,44.4,524.0
+LFT,"Lafayette, LA: Lafayette Regional Paul Fournet Field",408,37.51,34.8,42714.0
+SJC,"San Jose, CA: Norman Y. Mineta San Jose International",1120,37.33,34.6,430905.0
+OAJ,"Jacksonville/Camp Lejeune, NC: Albert J Ellis",215,37.26,35.3,17103.0
+DAL,"Dallas, TX: Dallas Love Field",318,37.24,30.2,412820.0
+LRD,"Laredo, TX: Laredo International",259,37.18,35.9,21517.0
+BIS,"Bismarck/Mandan, ND: Bismarck Municipal",356,37.13,35.7,24948.0
+BZN,"Bozeman, MT: Bozeman Yellowstone International",574,37.11,35.2,50740.0
+AEX,"Alexandria, LA: Alexandria International",254,37.07,35.0,24352.0
+EYW,"Key West, FL: Key West International",349,36.94,35.0,31684.0
+MOT,"Minot, ND: Minot International",206,36.8,32.0,16423.0
+YAK,"Yakutat, AK: Yakutat Airport",97,36.57,32.0,5888.0
+SHV,"Shreveport, LA: Shreveport Regional",424,36.48,34.7,55281.0
+OTZ,"Kotzebue, AK: Ralph Wien Memorial",110,36.32,34.5,7572.0
+MLB,"Melbourne, FL: Melbourne Orlando International",54,36.29,37.0,4170.0
+STC,"St. Cloud, MN: St. Cloud Regional",34,36.27,41.2,549.0
+PBG,"Plattsburgh, NY: Plattsburgh International",81,36.06,33.3,2757.0
+MYR,"Myrtle Beach, SC: Myrtle Beach International",675,36.03,35.4,65142.0
+JLN,"Joplin, MO: Joplin Regional",58,35.95,36.2,3265.0
+FAY,"Fayetteville, NC: Fayetteville Regional/Grannis Field",271,35.73,31.7,22401.0
+SJT,"San Angelo, TX: San Angelo Regional/Mathis Field",133,35.55,33.8,11795.0
+MRY,"Monterey, CA: Monterey Regional",278,35.51,34.9,41312.0
+JST,"Johnstown, PA: John Murtha Johnstown-Cambria County",21,35.48,38.1,1279.0
+ECP,"Panama City, FL: Northwest Florida Beaches International",314,35.48,36.0,34114.0
+MSO,"Missoula, MT: Missoula Montana",147,35.45,32.0,9230.0
+HRL,"Harlingen/San Benito, TX: Valley International",327,35.14,32.1,41572.0
+OGG,"Kahului, HI: Kahului Airport",680,35.1,32.9,194322.0
+TRI,"Bristol/Johnson City/Kingsport, TN: Tri Cities",308,35.09,34.7,23162.0
+ILM,"Wilmington, NC: Wilmington International",506,34.82,32.2,43784.0
+OAK,"Oakland, CA: Metro Oakland International",152,34.79,33.6,67853.0
+CNY,"Moab, UT: Canyonlands Regional",10,34.74,30.0,509.0
+HTS,"Ashland, WV: Tri-State/Milton J. Ferguson Field",91,34.7,34.1,4700.0
+ELM,"Elmira/Corning, NY: Elmira/Corning Regional",121,34.45,33.9,8746.0
+EWN,"New Bern/Morehead/Beaufort, NC: Coastal Carolina Regional",118,34.43,31.4,9620.0
+MSO,"Missoula, MT: Missoula International",293,34.43,33.8,29795.0
+BKG,"Branson, MO: Branson Airport",59,34.43,30.5,2868.0
+PAH,"Paducah, KY: Barkley Regional",56,34.4,32.1,3709.0
+BFL,"Bakersfield, CA: Meadows Field",225,34.39,32.9,31271.0
+ADK,"Adak Island, AK: Adak",87,34.3,29.9,754.0
+PSM,"Portsmouth, NH: Portsmouth International at Pease",39,34.11,33.3,944.0
+SLN,"Salina, KS: Salina Regional",35,34.09,34.3,2192.0
+ERI,"Erie, PA: Erie International/Tom Ridge Field",166,33.83,31.3,9979.0
+GFK,"Grand Forks, ND: Grand Forks International",182,33.82,31.9,11588.0
+SCK,"Stockton, CA: Stockton Metropolitan",22,33.76,31.8,1228.0
+CIU,"Sault Ste. Marie, MI: Chippewa County International",55,33.57,34.5,3109.0
+DLH,"Duluth, MN: Duluth International",210,33.39,31.4,17887.0
+GJT,"Grand Junction, CO: Grand Junction Regional",331,33.38,29.6,37725.0
+BIL,"Billings, MT: Billings Logan International",471,33.29,31.0,37010.0
+PAE,"Everett, WA: Snohomish County",61,33.12,32.8,11157.0
+OAK,"Oakland, CA: Metropolitan Oakland International",800,32.97,30.1,385556.0
+GTR,"Columbus, MS: Golden Triangle Regional",106,32.87,29.2,7955.0
+SBP,"San Luis Obispo, CA: San Luis County Regional",227,32.81,30.4,39821.0
+EAR,"Kearney, NE: Kearney Regional",24,32.7,29.2,1598.0
+ART,"Watertown, NY: Watertown International",42,32.64,28.6,2165.0
+RDM,"Bend/Redmond, OR: Roberts Field",210,32.61,29.0,41467.0
+MVY,"Martha's Vineyard, MA: Martha's Vineyard Airport",56,32.46,30.4,3091.0
+CDV,"Cordova, AK: Merle K Mudhole Smith",88,32.41,29.5,5311.0
+PSC,"Pasco/Kennewick/Richland, WA: Tri Cities",229,32.34,30.6,34264.0
+FCA,"Kalispell, MT: Glacier Park International",344,32.08,31.1,26651.0
+OGD,"Ogden, UT: Ogden-Hinckley",21,32.05,38.1,179.0
+STS,"Santa Rosa, CA: Charles M. Schulz - Sonoma County",138,31.92,29.0,12061.0
+ROW,"Roswell, NM: Roswell International Air Center",66,31.9,30.3,4808.0
+BIH,"Bishop, CA: Bishop Airport",10,31.68,30.0,223.0
+SNA,"Santa Ana, CA: John Wayne Airport-Orange County",1039,31.58,28.0,386858.0
+CGI,"Cape Girardeau, MO: Cape Girardeau Regional",36,31.46,27.8,1960.0
+BGM,"Binghamton, NY: Greater Binghamton/Edwin A. Link Field",95,31.46,29.5,5602.0
+DLG,"Dillingham, AK: Dillingham Airport",64,31.43,29.7,1582.0
+TYR,"Tyler, TX: Tyler Pounds Regional",143,31.43,27.3,15469.0
+ACT,"Waco, TX: Waco Regional",104,31.37,28.8,12407.0
+RKS,"Rock Springs, WY: Southwest Wyoming Regional",101,31.34,30.7,8418.0
+LMT,"Klamath Falls, OR: Crater Lake Klamath Regional",29,31.24,27.6,2691.0
+TXK,"Texarkana, AR: Texarkana Regional-Webb Field",129,31.13,25.6,10622.0
+LCH,"Lake Charles, LA: Lake Charles Regional",155,30.83,28.4,11737.0
+CLL,"College Station/Bryan, TX: Easterwood Field",197,30.75,27.4,16971.0
+SBA,"Santa Barbara, CA: Santa Barbara Municipal",371,30.71,26.1,87888.0
+ISN,"Williston, ND: Sloulin Field International",55,30.65,27.3,5280.0
+GCC,"Gillette, WY: Northeast Wyoming Regional",16,30.56,25.0,937.0
+GCK,"Garden City, KS: Garden City Regional",69,30.45,31.9,3795.0
+SMX,"Santa Maria, CA: Santa Maria Public/Capt. G. Allan Hancock Field",106,30.33,30.2,9663.0
+IDA,"Idaho Falls, ID: Idaho Falls Regional",186,30.32,26.9,26389.0
+GRI,"Grand Island, NE: Central Nebraska Regional",98,30.08,24.5,4350.0
+IAG,"Niagara Falls, NY: Niagara Falls International",67,30.05,28.4,2140.0
+OME,"Nome, AK: Nome Airport",103,29.78,29.1,6830.0
+OGS,"Ogdensburg, NY: Ogdensburg International",28,29.7,32.1,780.0
+KOA,"Kona, HI: Ellison Onizuka Kona International at Keahole",624,29.45,26.9,108580.0
+HYS,"Hays, KS: Hays Regional",43,29.43,25.6,2588.0
+GGG,"Longview, TX: East Texas Regional",116,29.41,27.6,7656.0
+FLO,"Florence, SC: Florence Regional",63,29.31,25.4,4153.0
+KTN,"Ketchikan, AK: Ketchikan International",132,29.25,27.3,21602.0
+LNY,"Lanai, HI: Lanai Airport",24,28.99,29.2,2866.0
+ITH,"Ithaca/Cortland, NY: Ithaca Tompkins Regional",81,28.86,25.9,4414.0
+LGB,"Long Beach, CA: Long Beach Airport",409,28.74,25.4,120460.0
+CPR,"Casper, WY: Casper/Natrona County International",149,28.67,28.9,18384.0
+PRC,"Prescott, AZ: Prescott Regional Ernest A Love Field",33,28.17,27.3,2135.0
+ROW,"Roswell, NM: Roswell Air Center",28,28.13,17.9,1554.0
+GTF,"Great Falls, MT: Great Falls International",221,27.81,24.4,21802.0
+LAW,"Lawton/Fort Sill, OK: Lawton-Fort Sill Regional",120,27.74,24.2,11022.0
+VCT,"Victoria, TX: Victoria Regional",33,27.73,24.2,1950.0
+CLD,"Carlsbad, CA: McClellan-Palomar",69,27.63,27.5,11515.0
+BET,"Bethel, AK: Bethel Airport",113,27.31,26.5,8722.0
+LIH,"Lihue, HI: Lihue Airport",585,27.3,24.8,100068.0
+RDD,"Redding, CA: Redding Regional",9,27.1,22.2,919.0
+LBL,"Liberal, KS: Liberal Mid-America Regional",40,26.73,27.5,2037.0
+MCW,"Mason City, IA: Mason City Municipal",27,26.73,25.9,1350.0
+HYA,"Hyannis, MA: Barnstable Municipal-Boardman/Polando Field",10,26.72,20.0,230.0
+PLN,"Pellston, MI: Pellston Regional Airport of Emmet County",71,26.5,25.4,4656.0
+SPS,"Wichita Falls, TX: Sheppard AFB/Wichita Falls Municipal",94,26.21,25.5,9931.0
+MKK,"Hoolehua, HI: Molokai",15,26.17,26.7,1126.0
+RIW,"Riverton/Lander, WY: Riverton Regional",6,25.87,16.7,272.0
+LBF,"North Platte, NE: North Platte Regional Airport Lee Bird Field",29,25.62,20.7,1582.0
+JNU,"Juneau, AK: Juneau International",116,25.28,20.7,33428.0
+RIW,"Riverton/Lander, WY: Central Wyoming Regional",14,25.06,28.6,621.0
+DRT,"Del Rio, TX: Del Rio International",33,24.81,24.2,1722.0
+HLN,"Helena, MT: Helena Regional",169,24.46,22.5,15395.0
+HVN,"New Haven, CT: Tweed New Haven",24,24.27,29.2,1435.0
+ESC,"Escanaba, MI: Delta County",52,23.97,17.3,2776.0
+CNY,"Moab, UT: Canyonlands Field",23,23.66,17.4,1209.0
+DVL,"Devils Lake, ND: Devils Lake Regional",43,23.53,18.6,2245.0
+BLI,"Bellingham, WA: Bellingham International",129,23.41,21.7,9372.0
+LAR,"Laramie, WY: Laramie Regional",69,23.0,21.7,3733.0
+YUM,"Yuma, AZ: Yuma MCAS/Yuma International",164,22.9,20.1,20244.0
+YKM,"Yakima, WA: Yakima Air Terminal/McAllister Field",46,22.65,19.6,2825.0
+ITO,"Hilo, HI: Hilo International",232,22.22,21.1,54223.0
+ALW,"Walla Walla, WA: Walla Walla Regional",33,21.87,18.2,1937.0
+BFF,"Scottsbluff, NE: Western Neb. Regional/William B. Heilig Field",37,21.8,18.9,1911.0
+SCC,"Deadhorse, AK: Deadhorse Airport",102,21.64,17.6,5376.0
+GCC,"Gillette, WY: Gillette Campbell County",76,21.28,19.7,6899.0
+ADQ,"Kodiak, AK: Kodiak Airport",83,20.91,18.1,4820.0
+TEX,"Telluride, CO: Telluride Regional",8,20.34,25.0,448.0
+EFD,"Houston, TX: Ellington",9,20.3,22.2,965.0
+PUW,"Pullman, WA: Pullman Moscow Regional",42,20.06,19.0,4093.0
+PUB,"Pueblo, CO: Pueblo Memorial",32,19.91,18.8,1566.0
+APN,"Alpena, MI: Alpena County Regional",61,19.76,16.4,3114.0
+SGU,"St. George, UT: St George Regional",106,19.6,12.3,24311.0
+CDC,"Cedar City, UT: Cedar City Regional",104,19.25,17.3,5620.0
+IPL,"El Centro, CA: Imperial County",43,19.17,18.6,3046.0
+RHI,"Rhinelander, WI: Rhinelander/Oneida County",69,18.88,17.4,4731.0
+SBY,"Salisbury, MD: Salisbury-Ocean City/Wicomico Regional",22,18.35,13.6,3013.0
+INL,"International Falls, MN: Falls International Einarson Field",60,17.94,11.7,3148.0
+FLG,"Flagstaff, AZ: Flagstaff Pulliam",116,17.76,14.7,15189.0
+DDC,"Dodge City, KS: Dodge City Regional",29,17.71,6.9,1461.0
+IMT,"Iron Mountain/Kingsfd, MI: Ford",67,17.62,14.9,3908.0
+SWO,"Stillwater, OK: Stillwater Regional",33,17.54,12.1,1863.0
+JMS,"Jamestown, ND: Jamestown Regional",58,17.21,13.8,4381.0
+TWF,"Twin Falls, ID: Joslin Field - Magic Valley Regional",110,16.87,13.6,12593.0
+CYS,"Cheyenne, WY: Cheyenne Regional/Jerry Olson Field",34,16.47,11.8,1368.0
+BJI,"Bemidji, MN: Bemidji Regional",68,16.29,14.7,3925.0
+ALS,"Alamosa, CO: San Luis Valley Regional/Bergman Field",6,15.73,16.7,322.0
+WYS,"West Yellowstone, MT: Yellowstone",49,15.52,12.2,2511.0
+IPT,"Williamsport, PA: Williamsport Regional",18,15.52,5.6,921.0
+LWS,"Lewiston, ID: Lewiston Nez Perce County",102,15.41,14.7,6687.0
+PIH,"Pocatello, ID: Pocatello Regional",126,14.99,13.5,12934.0
+EAT,"Wenatchee, WA: Pangborn Memorial",31,14.71,12.9,2070.0
+BTM,"Butte, MT: Bert Mooney",124,14.59,11.3,8288.0
+UTM,"Tunica, MS: Tunica Municipal",7,14.49,0.0,117.0
+EKO,"Elko, NV: Elko Regional",107,14.47,11.2,10018.0
+PIR,"Pierre, SD: Pierre Regional",15,14.29,13.3,679.0
+SUN,"Sun Valley/Hailey/Ketchum, ID: Friedman Memorial",124,14.21,10.5,16245.0
+HIB,"Hibbing, MN: Range Regional",58,14.06,10.3,3433.0
+ABR,"Aberdeen, SD: Aberdeen Regional",58,13.64,8.6,3527.0
+SHR,"Sheridan, WY: Sheridan County",18,13.21,11.1,983.0
+VEL,"Vernal, UT: Vernal Regional",35,13.14,8.6,1762.0
+VIS,"Visalia, CA: Visalia Municipal",9,13.06,11.1,525.0
+ATY,"Watertown, SD: Watertown Regional",10,12.09,10.0,535.0
+OXR,"Oxnard/Ventura, CA: Oxnard",40,12.02,10.0,4958.0
+BRD,"Brainerd, MN: Brainerd Lakes Regional",42,11.6,7.1,2327.0
+IYK,"Inyokern, CA: Inyokern Airport",44,8.62,9.1,3357.0
+SPN,"Saipan, TT: Francisco C. Ada Saipan International",42,7.8,4.8,1200.0
+MWH,"Moses Lake, WA: Grant County International",5,7.19,0.0,285.0
+JHM,"Kapalua, HI: Kapalua Airport",12,3.61,0.0,1361.0

@@ -1,0 +1,21 @@
+airport,airport_name,total_flights,avg_prob_high_delay_pct,policy_action
+DUT,"Unalaska, AK: Unalaska Airport",383.0,86.55,🔴 Ưu tiên can thiệp ngay
+SOP,"Pinehurst/Southern Pines, NC: Moore County",76.0,81.67,🔴 Ưu tiên can thiệp ngay
+MCN,"Macon, GA: Middle Georgia Regional",2628.0,78.95,🔴 Ưu tiên can thiệp ngay
+PQI,"Presque Isle/Houlton, ME: Presque Isle International",1597.0,78.63,🔴 Ưu tiên can thiệp ngay
+ISO,"Kinston, NC: Kinston Regional Jetport at Stallings Field",498.0,76.07,🔴 Ưu tiên can thiệp ngay
+APF,"Naples, FL: Naples Municipal",726.0,74.96,🔴 Ưu tiên can thiệp ngay
+PGD,"Punta Gorda, FL: Punta Gorda Airport",17514.0,70.68,🔴 Ưu tiên can thiệp ngay
+LGA,"New York, NY: LaGuardia",1002603.0,67.52,🔴 Ưu tiên can thiệp ngay
+EWR,"Newark, NJ: Newark Liberty International",1218153.0,67.41,🔴 Ưu tiên can thiệp ngay
+SCK,"Stockton, CA: Stockton Metro",1080.0,66.88,🔴 Ưu tiên can thiệp ngay
+BQN,"Aguadilla, PR: Rafael Hernandez",13495.0,66.41,🔴 Ưu tiên can thiệp ngay
+CIC,"Chico, CA: Chico Municipal",6221.0,64.56,🔴 Ưu tiên can thiệp ngay
+OTH,"North Bend/Coos Bay, OR: Southwest Oregon Regional",4172.0,63.42,🔴 Ưu tiên can thiệp ngay
+SFB,"Sanford, FL: Orlando Sanford International",30202.0,63.0,🔴 Ưu tiên can thiệp ngay
+PSE,"Ponce, PR: Mercedita",6552.0,62.9,🔴 Ưu tiên can thiệp ngay
+TTN,"Trenton, NJ: Trenton Mercer",11820.0,62.44,🔴 Ưu tiên can thiệp ngay
+ILG,"Wilmington, DE: New Castle",860.0,59.55,🟡 Theo dõi tăng cường
+AZA,"Phoenix, AZ: Phoenix - Mesa Gateway",12299.0,59.39,🟡 Theo dõi tăng cường
+SLE,"Salem, OR: McNary Field",482.0,59.22,🟡 Theo dõi tăng cường
+SFO,"San Francisco, CA: San Francisco International",1293774.0,59.2,🟡 Theo dõi tăng cường

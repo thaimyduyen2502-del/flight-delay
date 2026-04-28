@@ -1,0 +1,54 @@
+carrier,carrier_name,total_flights,delay_rate_pct,avg_delay_min,carrier_fault_pct,risk_level
+KS,Peninsula Airways Inc.,6468.0,31.44,1318.3,58.1,Rủi ro cao – cần can thiệp
+F9,Frontier Airlines,2080105.0,26.24,2696.88,57.0,Rủi ro cao – cần can thiệp
+AX,Trans States Airlines,357457.0,24.53,1974.74,57.5,Cần theo dõi
+EV,Atlantic Southeast Airlines,5058337.0,24.43,2992.11,50.5,Cần theo dõi
+B6,JetBlue Airways,9444109.0,24.39,5765.01,53.4,Cần theo dõi
+C5,"Commutair Aka Champlain Enterprises, Inc.",561835.0,24.3,2270.56,50.2,Cần theo dõi
+G4,Allegiant Air,1548255.0,23.77,1334.61,56.0,Cần theo dõi
+NK,Spirit Air Lines,825301.0,23.61,5053.91,27.1,Cần theo dõi
+OH,Comair Inc.,3532845.0,22.29,2755.34,41.9,Cần theo dõi
+NW,Northwest Airlines Inc.,5538547.0,22.04,3662.06,50.0,Cần theo dõi
+CO,Continental Air Lines Inc.,4898287.0,21.95,4351.62,29.5,Cần theo dõi
+RU,ExpressJet Airlines Inc.,2369441.0,21.81,3402.68,24.9,Cần theo dõi
+MQ,American Eagle Airlines Inc.,10364892.0,21.78,4185.06,43.3,Cần theo dõi
+XE,ExpressJet Airlines Inc.,4298985.0,21.77,3956.46,35.8,Cần theo dõi
+F9,Frontier Airlines Inc.,2240304.0,21.58,1756.23,39.2,Cần theo dõi
+NK,Spirit Airlines,2963204.0,21.47,4917.38,37.4,Cần theo dõi
+EV,ExpressJet Airlines Inc.,7634597.0,21.24,4236.58,55.9,Cần theo dõi
+DH,Atlantic Coast Airlines,748216.0,21.15,3913.17,36.8,Cần theo dõi
+AA,American Airlines Inc.,18902864.0,21.01,8088.39,46.8,Cần theo dõi
+VX,Virgin America,779222.0,20.45,3446.97,26.2,Cần theo dõi
+AA,American Airlines Network,12086282.0,20.39,10053.9,62.3,Cần theo dõi
+UA,United Air Lines Inc.,14010616.0,20.14,6161.8,44.4,Cần theo dõi
+FL,AirTran Airways Corporation,4859932.0,20.02,3923.87,32.1,Cần theo dõi
+EV,ExpressJet Airlines LLC,298486.0,19.86,1744.91,42.6,Cần theo dõi
+DH,Independence Air,394398.0,19.55,3176.34,32.2,Cần theo dõi
+TZ,ATA Airlines d/b/a ATA,361510.0,19.49,2229.7,31.1,Cần theo dõi
+YV,Mesa Airlines Inc.,5482854.0,19.48,2192.73,63.6,Cần theo dõi
+US,US Airways Inc.,10365850.0,19.23,4516.92,42.5,Cần theo dõi
+HP,America West Airlines Inc.,1005173.0,19.18,2708.45,55.0,Cần theo dõi
+MQ,Envoy Air,4913572.0,19.06,2002.47,41.2,Cần theo dõi
+G7,GoJet Airlines LLC d/b/a United Express,853127.0,18.87,1489.22,50.9,Cần theo dõi
+WN,Southwest Airlines,18009392.0,18.87,10487.2,63.6,Cần theo dõi
+ZW,Air Wisconsin Airlines Corp,1045677.0,18.78,1681.42,54.0,Cần theo dõi
+WN,Southwest Airlines Co.,33623695.0,18.78,12025.4,57.6,Cần theo dõi
+UA,United Air Lines Network,8365942.0,18.68,6319.53,48.7,Cần theo dõi
+AS,Alaska Airlines Network,3150460.0,18.03,2172.3,47.3,Cần theo dõi
+9E,Pinnacle Airlines Inc.,2443658.0,18.01,1959.76,52.4,Cần theo dõi
+OH,PSA Airlines Inc.,3276019.0,17.98,2764.46,56.0,Ổn định
+CP,Compass Airlines,413188.0,17.92,2938.78,66.4,Ổn định
+OO,SkyWest Airlines Inc.,27227546.0,17.31,3391.17,60.2,Ổn định
+C5,CommuteAir LLC dba CommuteAir,324712.0,17.13,1635.85,60.8,Ổn định
+DL,Delta Air Lines Inc.,20127693.0,17.03,4624.84,48.1,Ổn định
+AS,Alaska Airlines Inc.,4615971.0,17.01,2115.86,55.8,Ổn định
+PT,Piedmont Airlines,1405576.0,15.39,1535.53,43.4,Ổn định
+YX,Republic Airline,4280126.0,15.16,3080.82,41.1,Ổn định
+HA,Hawaiian Airlines Network,1004585.0,14.95,2101.89,89.8,Ổn định
+EM,Empire Airlines Inc.,46217.0,14.87,1431.88,73.3,Ổn định
+DL,Delta Air Lines Network,12474513.0,14.35,5355.29,62.8,Ổn định
+QX,Horizon Air,1380217.0,14.29,1238.42,53.6,Ổn định
+9E,Endeavor Air Inc.,3505097.0,13.82,1978.36,49.7,Ổn định
+9K,Cape Air,3339.0,8.81,472.39,85.7,Ổn định
+HA,Hawaiian Airlines Inc.,1873655.0,7.76,1236.19,94.6,Ổn định
+AQ,Aloha Airlines Inc.,179478.0,7.1,1035.35,88.8,Ổn định

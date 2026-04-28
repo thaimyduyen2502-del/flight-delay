@@ -1,0 +1,16 @@
+airport,airport_name,total_flights,delay_rate_pct,avg_delay_min,est_cost_billion_usd
+PSE,"Ponce, PR: Mercedita",29477.0,27.49,826.91,0.036
+ISO,"Kinston, NC: Kinston Regional Jetport at Stallings Field",2916.0,27.87,1116.13,0.004
+APF,"Naples, FL: Naples Municipal",4842.0,27.98,1006.36,0.005
+PGD,"Punta Gorda, FL: Punta Gorda Airport",83078.0,28.01,9925.95,0.135
+OTH,"North Bend/Coos Bay, OR: Southwest Oregon Regional",19137.0,28.03,850.61,0.025
+PQI,"Presque Isle/Houlton, ME: Presque Isle International",7559.0,28.66,1236.93,0.015
+BQN,"Aguadilla, PR: Rafael Hernandez",67645.0,28.68,976.89,0.09
+SCK,"Stockton, CA: Stockton Metro",4308.0,28.68,806.05,0.005
+MCN,"Macon, GA: Middle Georgia Regional",12986.0,31.63,1875.52,0.019
+SLE,"Salem, OR: McNary Field",1771.0,31.95,566.91,0.001
+ILG,"Wilmington, DE: New Castle",4224.0,32.22,814.05,0.007
+CDB,"Cold Bay, AK: Cold Bay Airport",520.0,34.73,201.49,0.0
+FOE,"Topeka, KS: Topeka Regional",906.0,36.04,1287.8,0.002
+DUT,"Unalaska, AK: Unalaska Airport",4190.0,36.85,1328.01,0.006
+SOP,"Pinehurst/Southern Pines, NC: Moore County",628.0,42.19,537.48,0.001
